@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://premsingh.dev/sitemap.xml
+Sitemap: https://prem-singh-fedev.vercel.app/sitemap.xml
